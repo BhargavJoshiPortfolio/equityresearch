@@ -1,1 +1,1 @@
-window.PRICE_META = {"updatedAt":"2026-12-02T16:53:29.338Z","lastDate":"2026-12-02"};
+window.PRICE_META = {"updatedAt":"2026-12-03T21:02:31.028Z","lastDate":"2026-12-03"};
