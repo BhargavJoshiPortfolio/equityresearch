@@ -46,13 +46,13 @@
   "IFX": {
     "symbol": "IFX",
     "currency": "EUR",
-    "currentPrice": 47.86,
+    "currentPrice": 46.45,
     "fiftyTwoWeekHigh": 88.83,
     "fiftyTwoWeekLow": 34.8,
-    "threeYearReturnPct": 32.9,
-    "oneYearReturnPct": 30.3,
-    "dataPoints": 762,
-    "lastDate": "2026-12-03"
+    "threeYearReturnPct": 29,
+    "oneYearReturnPct": 27.3,
+    "dataPoints": 763,
+    "lastDate": "2026-12-04"
   },
   "MU": {
     "symbol": "MU",
@@ -68,11 +68,11 @@
   "RTX": {
     "symbol": "RTX",
     "currency": "USD",
-    "currentPrice": 205.42,
+    "currentPrice": 205.49,
     "fiftyTwoWeekHigh": 226.88,
     "fiftyTwoWeekLow": 168.65,
-    "threeYearReturnPct": 147.1,
-    "oneYearReturnPct": 21.9,
+    "threeYearReturnPct": 147.2,
+    "oneYearReturnPct": 22,
     "dataPoints": 753,
     "lastDate": "2026-12-03"
   }
