@@ -49,10 +49,10 @@
     "currentPrice": 47.03,
     "fiftyTwoWeekHigh": 88.83,
     "fiftyTwoWeekLow": 34.8,
-    "threeYearReturnPct": 32.9,
-    "oneYearReturnPct": 30.3,
-    "dataPoints": 762,
-    "lastDate": "2026-12-03"
+    "threeYearReturnPct": 30.6,
+    "oneYearReturnPct": 28.8,
+    "dataPoints": 763,
+    "lastDate": "2026-12-04"
   },
   "MU": {
     "symbol": "MU",
@@ -70,7 +70,7 @@
     "currency": "USD",
     "currentPrice": 206.26,
     "fiftyTwoWeekHigh": 226.88,
-    "fiftyTwoWeekLow": 168.94,
+    "fiftyTwoWeekLow": 169.54,
     "threeYearReturnPct": 149.4,
     "oneYearReturnPct": 20.4,
     "dataPoints": 753,
