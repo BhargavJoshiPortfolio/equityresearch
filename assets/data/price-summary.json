@@ -2,78 +2,78 @@
   "PLTR": {
     "symbol": "PLTR",
     "currency": "USD",
-    "currentPrice": 180.87,
+    "currentPrice": 179.83,
     "fiftyTwoWeekHigh": 212.94,
     "fiftyTwoWeekLow": 106.37,
-    "threeYearReturnPct": 917.8,
-    "oneYearReturnPct": -3.7,
+    "threeYearReturnPct": 927.6,
+    "oneYearReturnPct": -4.1,
     "dataPoints": 753,
-    "lastDate": "2026-12-10"
+    "lastDate": "2026-12-11"
   },
   "GILD": {
     "symbol": "GILD",
     "currency": "USD",
-    "currentPrice": 169.39,
+    "currentPrice": 166.23,
     "fiftyTwoWeekHigh": 179.68,
     "fiftyTwoWeekLow": 116.88,
-    "threeYearReturnPct": 111.5,
-    "oneYearReturnPct": 39.6,
+    "threeYearReturnPct": 105.7,
+    "oneYearReturnPct": 34.9,
     "dataPoints": 753,
-    "lastDate": "2026-12-10"
+    "lastDate": "2026-12-11"
   },
   "HIMX": {
     "symbol": "HIMX",
     "currency": "USD",
-    "currentPrice": 7.26,
+    "currentPrice": 7.42,
     "fiftyTwoWeekHigh": 25.09,
     "fiftyTwoWeekLow": 6.79,
-    "threeYearReturnPct": 33.2,
-    "oneYearReturnPct": -23.4,
+    "threeYearReturnPct": 36.4,
+    "oneYearReturnPct": -18.6,
     "dataPoints": 753,
-    "lastDate": "2026-12-10"
+    "lastDate": "2026-12-11"
   },
   "CRWD": {
     "symbol": "CRWD",
     "currency": "USD",
-    "currentPrice": 234.57,
+    "currentPrice": 231.4,
     "fiftyTwoWeekHigh": 286.99,
     "fiftyTwoWeekLow": 85.68,
-    "threeYearReturnPct": 279.9,
-    "oneYearReturnPct": 80.6,
+    "threeYearReturnPct": 272.4,
+    "oneYearReturnPct": 78.8,
     "dataPoints": 753,
-    "lastDate": "2026-12-10"
+    "lastDate": "2026-12-11"
   },
   "IFX": {
     "symbol": "IFX",
     "currency": "EUR",
-    "currentPrice": 44.435,
+    "currentPrice": 45.415,
     "fiftyTwoWeekHigh": 88.83,
     "fiftyTwoWeekLow": 34.8,
-    "threeYearReturnPct": 20.4,
-    "oneYearReturnPct": 21.5,
+    "threeYearReturnPct": 23.1,
+    "oneYearReturnPct": 24.2,
     "dataPoints": 763,
     "lastDate": "2026-12-11"
   },
   "MU": {
     "symbol": "MU",
     "currency": "USD",
-    "currentPrice": 709.77,
+    "currentPrice": 756.75,
     "fiftyTwoWeekHigh": 1255,
     "fiftyTwoWeekLow": 221.69,
-    "threeYearReturnPct": 812.4,
-    "oneYearReturnPct": 169.1,
+    "threeYearReturnPct": 868.2,
+    "oneYearReturnPct": 192.8,
     "dataPoints": 753,
-    "lastDate": "2026-12-10"
+    "lastDate": "2026-12-11"
   },
   "RTX": {
     "symbol": "RTX",
     "currency": "USD",
-    "currentPrice": 204.72,
+    "currentPrice": 206.04,
     "fiftyTwoWeekHigh": 226.88,
     "fiftyTwoWeekLow": 170.78,
-    "threeYearReturnPct": 150,
-    "oneYearReturnPct": 17.2,
+    "threeYearReturnPct": 154.2,
+    "oneYearReturnPct": 16.1,
     "dataPoints": 753,
-    "lastDate": "2026-12-10"
+    "lastDate": "2026-12-11"
   }
 }
