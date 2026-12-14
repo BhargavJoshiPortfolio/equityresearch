@@ -46,13 +46,13 @@
   "IFX": {
     "symbol": "IFX",
     "currency": "EUR",
-    "currentPrice": 45.415,
+    "currentPrice": 45.52,
     "fiftyTwoWeekHigh": 88.83,
     "fiftyTwoWeekLow": 34.8,
-    "threeYearReturnPct": 23.1,
-    "oneYearReturnPct": 24.2,
-    "dataPoints": 763,
-    "lastDate": "2026-12-11"
+    "threeYearReturnPct": 18.6,
+    "oneYearReturnPct": 27,
+    "dataPoints": 761,
+    "lastDate": "2026-12-14"
   },
   "MU": {
     "symbol": "MU",
